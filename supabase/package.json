@@ -9,7 +9,7 @@
     "bundle:check": "cd functions && deno bundle --import-map deno.json --output /dev/null process-capture/index.ts"
   },
   "devDependencies": {
-    "deno": "2.9.6",
+    "deno": "2.9.9",
     "supabase": "2.121.0"
   }
 }
